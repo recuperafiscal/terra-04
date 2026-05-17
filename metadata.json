@@ -1,0 +1,8 @@
+{
+  "name": "Terrabricks Premium App",
+  "description": "Futuristic premium link-in-bio experience for Terrabricks, a smart ecological brick factory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
